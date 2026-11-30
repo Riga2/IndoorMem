@@ -1,6 +1,6 @@
 # IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds
 
-## [Paper]() | [Project page](https://riga2.github.io/indoormem/)
+## [Paper](https://arxiv.org/abs/2611.35610) | [Project page](https://riga2.github.io/indoormem/)
 
 ![Teaser](user-imgs/teaser.png)
 
