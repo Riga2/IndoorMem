@@ -1,0 +1,17 @@
+# Versions from the working minimax-h3 environment; install CUDA-compatible PyTorch and flash-attn separately.
+torch==2.11.0
+torchvision==0.26.0
+torchaudio==2.11.0
+transformers==5.12.1
+tokenizers==0.23.0rc0
+safetensors==0.8.0
+numpy==2.3.5
+numba==0.65.1
+Pillow==11.3.0
+imageio==2.36.0
+imageio-ffmpeg==0.5.1
+einops==0.9.0.dev0
+sentencepiece==0.2.2
+protobuf==6.33.6
+tqdm==4.70.0
+triton==3.6.0

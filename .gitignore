@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+models/
+outputs/
+provenance/
+validation/
+tests/
+*.log
+build/
+dist/
+*.egg-info/
+logs/
+
+

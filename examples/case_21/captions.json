@@ -1,0 +1,6 @@
+{
+  "case_21/trajectory_000/frames_000000_000243": "[Shot 1] The interior has a modern style, a cool color palette, and even lighting. The camera moves from the observation lounge into the utility store. Along this segment, a door and a window are expected to be visible.",
+  "case_21/trajectory_000/frames_000242_000485": "[Shot 1] The interior has a modern style, a cool color palette, and even lighting. The camera moves from the utility store into the observation lounge. Along this segment, doors are expected to be visible.",
+  "case_21/trajectory_000/frames_000484_000727": "[Shot 1] The interior has a modern style, a cool color palette, and even lighting. The camera moves from the observation lounge into the galley, then returns to the observation lounge. Along this segment, doors and a window are expected to be visible.",
+  "case_21/trajectory_000/frames_000726_000969": "[Shot 1] The interior has a modern style, a cool color palette, and even lighting. The camera moves within the observation lounge without entering another room. Along this segment, doors and a window are expected to be visible."
+}

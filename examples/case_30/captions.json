@@ -1,0 +1,6 @@
+{
+  "case_30/trajectory_000/frames_000000_000243": "[Shot 1] The interior has a simple style, a warm color palette, and bright lighting. The camera moves from the kitchen into the dining room, then enters the living room. Along this segment, doors, windows, and open passages are expected to be visible.",
+  "case_30/trajectory_000/frames_000242_000485": "[Shot 1] The interior has a simple style, a warm color palette, and bright lighting. The camera moves from the living room into the dining room, then enters the kitchen. Along this segment, doors, windows, and open passages are expected to be visible.",
+  "case_30/trajectory_000/frames_000484_000727": "[Shot 1] The interior has a simple style, a warm color palette, and bright lighting. The camera moves from the kitchen into the dining room, then enters the entry. Along this segment, doors, windows, and open passages are expected to be visible.",
+  "case_30/trajectory_000/frames_000726_000969": "[Shot 1] The interior has a simple style, a warm color palette, and bright lighting. The camera moves from the entry into the bathroom, then returns to the entry. Along this segment, doors, windows, and open passages are expected to be visible."
+}

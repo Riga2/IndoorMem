@@ -1,0 +1,20 @@
+{
+  "model_root": "models",
+  "lora_checkpoint": "models/indoormem/step-1000.safetensors",
+  "num_gpus": 8,
+  "workers": 8,
+  "device": "cuda:0",
+  "generation_seed": 42,
+  "memory_seed": 42,
+  "door_relevance_mode": "strict",
+  "num_inference_steps": 50,
+  "first_lora_scale": 0.25,
+  "later_lora_scale": 0.5,
+  "cfg_scale": 1.0,
+  "negative_prompt": "",
+  "vram_reserve_gb": 5.0,
+  "vram_management": true,
+  "tiled_vae": true,
+  "save_frames": true,
+  "video_quality": 5
+}
