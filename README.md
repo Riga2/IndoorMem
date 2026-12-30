@@ -65,7 +65,12 @@ Use `--resume` with unchanged inputs and settings. Choose a new `--output-dir` a
 ## Citation
 If you find this repository useful in your project, please cite the following work. :)
 ```
-TBD...
+@article{li2026indoormem,
+  title={IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds},
+  author={Li, Jia and Chen, Yihang and Yan, Han and Ma, Xin and Jin, Yanghua and Cai, Jianfei and Wong, Tien-Tsin},
+  journal={arXiv preprint arXiv:2611.35610},
+  year={2026}
+}
 ```
 
 ## Acknowledgments
